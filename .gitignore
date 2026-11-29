@@ -1,0 +1,9 @@
+# Local configuration and research runs
+.env
+.env.*
+.claude/
+.codex/
+.aris/
+idea-stage/
+__pycache__/
+.DS_Store
